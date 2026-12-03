@@ -1,0 +1,55 @@
+Sample runs, metro_route_finder (times are approximate sample data)
+
+=== python main.py Dokki "Ain Shams" ===
+
+From : Dokki
+To   : Ain Shams
+Mode : fastest (least travel time)
+
+Line 2: Dokki -> Al-Shohadaa  (5 stops, ~12 min)
+  Dokki -> Opera -> Sadat -> Mohamed Naguib -> Attaba -> Al-Shohadaa
+  Transfer at Al-Shohadaa to Line 1
+
+Line 1: Al-Shohadaa -> Ain Shams  (10 stops, ~21 min)
+  Al-Shohadaa -> Ghamra -> El-Demerdash -> Manshiet El-Sadr -> Kobri El-Qobba -> Hammamat El-Qobba -> Saray El-Qobba -> Hadayeq El-Zaitoun -> Helmeyet El-Zaitoun -> El-Matareyya -> Ain Shams
+
+Total: 15 stops, 1 transfer, ~37 min
+Path: 16 stations from Dokki to Ain Shams
+
+Times are approximate sample data, not an official timetable.
+
+=== python main.py "Adly Mansour" "Cairo University" --mode fewest ===
+
+From : Adly Mansour
+To   : Cairo University
+Mode : fewest stops
+
+Line 3: Adly Mansour -> Attaba  (18 stops, ~37 min)
+  Adly Mansour -> El Haykestep -> Omar Ibn El-Khattab -> Qobaa -> Hesham Barakat -> El-Nozha -> Nadi El-Shams -> Alf Maskan -> Heliopolis Square -> Haroun -> Al-Ahram -> Koleyet El-Banat -> Stadium -> Fair Zone -> Abbassia -> Abdou Pasha -> El Geish -> Bab El Shaaria -> Attaba
+  Transfer at Attaba to Line 2
+
+Line 2: Attaba -> Cairo University  (6 stops, ~14 min)
+  Attaba -> Mohamed Naguib -> Sadat -> Opera -> Dokki -> El Bohoth -> Cairo University
+
+Total: 24 stops, 1 transfer, ~55 min
+Path: 25 stations from Adly Mansour to Cairo University
+
+Times are approximate sample data, not an official timetable.
+
+=== python main.py tahrir ramses  (aliases and lower case) ===
+
+From : Sadat
+To   : Al-Shohadaa
+Mode : fastest (least travel time)
+
+Line 1: Sadat -> Al-Shohadaa  (3 stops, ~6 min)
+  Sadat -> Nasser -> Orabi -> Al-Shohadaa
+
+Total: 3 stops, 0 transfers, ~6 min
+Path: 4 stations from Sadat to Al-Shohadaa
+
+Times are approximate sample data, not an official timetable.
+
+=== python main.py Dokki Hogwarts  (unknown station) ===
+Unknown station: Hogwarts
+(exit code 2)

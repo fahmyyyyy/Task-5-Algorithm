@@ -1,0 +1,38 @@
+Sample run, campus_cabling_planner
+
+=== python main.py --prim ===
+Campus Cabling Planner (Kruskal + Union-Find)
+
+Buildings (6): Library, Engineering, Admin, Science Labs, Cafeteria, Dorms
+
+Possible cable routes (9), cheapest first:
+  1. Library - Engineering            1 unit
+  2. Engineering - Admin              2 units
+  3. Admin - Cafeteria                3 units
+  4. Cafeteria - Dorms                3 units
+  5. Library - Admin                  4 units
+  6. Engineering - Science Labs       6 units
+  7. Admin - Science Labs             7 units
+  8. Science Labs - Cafeteria         7 units
+  9. Science Labs - Dorms             8 units
+
+Greedy walk through the cables:
+  take   Library - Engineering          (1 unit)
+  take   Engineering - Admin            (2 units)
+  take   Admin - Cafeteria              (3 units)
+  take   Cafeteria - Dorms              (3 units)
+  skip   Library - Admin                (4 units, would close a loop)
+  take   Engineering - Science Labs     (6 units)
+  done   all 6 buildings connected with 5 cables
+
+Cables to lay (5), total 15 units (about 150 m):
+  1. Library - Engineering            1 unit
+  2. Engineering - Admin              2 units
+  3. Admin - Cafeteria                3 units
+  4. Cafeteria - Dorms                3 units
+  5. Engineering - Science Labs       6 units
+
+Buildings connected: 6 of 6
+Prim check: 15 units with 5 cables (same plan)
+
+Costs are sample data: 1 unit = 10 m of cable.
